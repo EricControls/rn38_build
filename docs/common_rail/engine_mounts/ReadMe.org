@@ -47,3 +47,14 @@
    <img src="./tdi_in_engine_bay_3.jpg" width="600">
    <img src="./tdi_in_engine_bay_4.jpg" width="600">
    #+END_HTML
+
+** Semi Finished
+   Engine side mounts are finished. The chassis side mounts are tack'ed only as I need to check
+   fitment in the engine bay before I finish them in case they need adjustments. First time welding
+   1/4in mild steel, learned a lot.
+
+   #+BEGIN_HTML
+   <img src="./EngineMountChassisSideLH_tacked.JPG" width="600">
+   <img src="./EngineMountChassisSideLH_sidebysidecompare.JPG" width="600">
+   <img src="./EngineMountSemiFinished.JPG" width="600">
+   #+END_HTML

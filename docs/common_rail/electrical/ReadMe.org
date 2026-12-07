@@ -13,3 +13,21 @@
    - [[https://drive.google.com/file/d/1sY_qYCQMJ6KPikZYNQ9rVLyK7spUNtxH/view][Widget Man FDM2]]
    - Factory 8P TDI fan controller
    - Others?
+
+
+*** SPAL Fan Score! <2026-12-07 Mon>
+    Scored an unbeatable local deal on a 16-inch SPAL brushless fan with an integrated controller!
+    With Nikola Corporation shutting down, there’s a steady supply of surplus parts floating around
+    in my area.  The fan supports both PWM and analog control inputs. The only downside is that it’s
+    a 24V unit (no surprise since it came from a semi-truck platform), so I'll be pairing it with a
+    12V-to-24V DC-DC booster. Even with the added cost of the converter, it's a massive bargain for
+    a fan I used to consider a "dream" part.
+
+    For controls, I'm going to feed it straight from the EDC17's PWM output. If the stock fan curve
+    needs tweaking, I can intercept the signal with a secondary controller to remap the scaling
+    before sending it to the SPAL. There are already multiple controllers on-board that can do the
+    scaling for me.
+
+    #+BEGIN_HTML
+   <img src="./BBL339P_snippet.png" width="600">
+   #+END_HTML

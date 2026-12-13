@@ -4,20 +4,23 @@
   - Engine: CJAA 2.0 TDI
   - Intended Use: Mockup/Spare parts
 
-  The factory turbo will used. Though the original orientation will not work. The exhaust exit
-  points in the wrong direction and to correct this the turbo must be flipped. All but 2 holes on
-  the manifold line up. The cold side wont be flipped so a clocking pin and new slot will need to be
-  created. These modifications can be done by a skilled and steady hand or milled on a machine.
+  The factory turbo will be temporarily used. Though the original orientation will not work. The
+  exhaust exit points in the wrong direction and to correct this the turbo must be flipped. All but
+  2 holes on the manifold line up. The cold side wont be flipped so a clocking pin and new slot will
+  need to be created. These modifications can be done by a skilled and steady hand or milled on a
+  machine. The end goal will be to move to a larger turbo and a better exhaust manifold whether
+  that's buying one or fab'ing one up myself well shall see.
 
   #+BEGIN_HTML
   <img src="./turbo_flip_mockup.jpeg" width="600">
   #+END_HTML
 
 ** Feed/Dump lines
-   The factory turbo feed line was bent to the new feed location. This is a no/low budget solution,
-   I have to be careful here as I've heard the lines could break. Braided custom lines are probably
-   a better solution here but this was done just to get keep the swap moving along. The dump tubes
-   were shortened and a coolant line that tapers on the inner diameter fit ok.
+   The factory turbo feed line was bent to the new feed location, this is part of the temporary
+   setup mentioned earlier. This is a no/low budget solution, I have to be careful here as I've
+   heard the lines could break. Braided custom lines ARE a better solution. This sketchy solution is
+   just to keep the swap moving along. The dump tubes were shortened and a coolant line that tapers
+   on the inner diameter fit ok, for now.
 
    #+BEGIN_HTML
    <img src="./turbo_feed_line_bent.jpeg" width="600">

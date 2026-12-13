@@ -31,6 +31,12 @@ Comprehensive documentation of the partial restoration and modification of my 19
     -   Transmission: R151F
     -   Other Upgrades: BMW CP3 HPFP, Fast Forward wiring, EHPS
 
+-   Disclaimer
+
+    This is my first time documenting a build like this publicly (and my first real go at a swap of  
+    this magnitude). I’m learning as I go, so expect things to change, some rough edges, and the  
+    occasional mistake. Feedback, corrections, and suggestions are very welcome!  
+
 
 # CAD Work
 

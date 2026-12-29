@@ -14,7 +14,6 @@
    - Factory 8P TDI fan controller
    - Others?
 
-
 *** SPAL Fan Score! <2026-12-07 Mon>
     Scored an unbeatable local deal on a 16-inch SPAL brushless fan with an integrated controller!
     With Nikola Corporation shutting down, there’s a steady supply of surplus parts floating around
@@ -31,3 +30,58 @@
     #+BEGIN_HTML
    <img src="./BBL339P_snippet.png" width="600">
    #+END_HTML
+
+* Wiring Harness BOM / Reference
+  Handy reference for building the EDC17 harness. I am not planning on building my own harness but I
+  may not have a choice so here I'm laying down notes to free up my brain storage. Colors and gages
+  based on factory CJAA/CBEA diagrams and typical TDI swap practice. Exact pin colors can vary
+  slightly by year/model so make sure to verify against the wiring diagram for your specific ECU.
+
+** Wire Gauges (metric / AWG approx)
+   | Metric   | Approx AWG | Typical Use                              |
+   |----------+------------+------------------------------------------|
+   | 0.35 mm² | 22 AWG     | Sensor signals, CAN, K-line, low current |
+   | 0.5 mm²  | 20 AWG     | Most sensors, actuators, pedal, switches |
+   | 0.75 mm² | 18 AWG     | Medium power, some relays                |
+   | 1.0 mm²  | 16–17 AWG  | Higher current circuits                  |
+   | 1.5 mm²  | 15–16 AWG  | Main switched power feeds                |
+   | 2.5 mm²  | 13–14 AWG  | Grounds, heavier power                   |
+   | 4.0 mm²+ | 12 AWG+    | Main battery power / high-current grounds|
+
+** Core Solid Colors Needed
+   - Brown (br) — Grounds (buy the most of this). 0.5–2.5 mm² (20–13 AWG)
+   - Red (rt / ro) — Battery / switched power. 0.5–2.5 mm² (20–13 AWG)
+   - Black (sw) — Power, signals, or control. 0.35–1.0 mm² (22–16 AWG)
+   - White (ws) — Signals / sensor. 0.35–0.5 mm² (22–20 AWG)
+   - Blue (bl) — Signals. 0.35–0.5 mm² (22–20 AWG)
+   - Green (gn) — Signals / control. 0.35–0.5 mm² (22–20 AWG)
+   - Yellow (ge) — Signals / power. 0.35–0.5 mm² (22–20 AWG)
+   - Gray / Grey (gr) — Signals. 0.35–0.5 mm² (22–20 AWG)
+   - Violet / Lilac (li / vi) — Signals / control. 0.35–0.5 mm² (22–20 AWG)
+
+** Common Stripes (smaller quantities)
+   - Red/Green (rt/gn) — Main power feeds. 1.0–1.5 mm² (16–15 AWG)
+   - Black/Gray (sw/gr) — 0.35–0.5 mm² (22–20 AWG)
+   - Gray/Blue (gr/bl) — 0.35–0.5 mm² (22–20 AWG)
+   - White/Gray (ws/gr) — 0.35–0.5 mm² (22–20 AWG)
+   - Brown/Yellow (br/ge) — 0.35–0.5 mm² (22–20 AWG)
+   - Black/Brown (sw/br) — 0.35–0.5 mm² (22–20 AWG)
+   - Yellow/Violet (ge/vi) — 0.35–0.5 mm² (22–20 AWG)
+   - Blue/Red (bl/rt) — 0.35–0.5 mm² (22–20 AWG)
+   - Gray/Black (gr/sw) — 0.35–0.5 mm² (22–20 AWG)
+   - White/Blue (ws/bl) — 0.35–0.5 mm² (22–20 AWG)
+
+** Notes
+   - With a Stage 2.5 / delete tune you can skip most post-turbo EGT, DPF pressure, NOx, EGR, and
+     swirl-flap wires.
+   - Still needed: primary EGT, primary O2, crank, cam, MAP/IAT, coolant, fuel temp, pedal,
+     injectors, fuel metering valve, glow plugs, VNT actuator, power, grounds, CAN.
+   - Factory wiring re-uses colors — always label both ends.
+   - Sources: Remington Industries (solids), Monkey Fab Garage (cheap 25 ft TXL), Amazon assortment
+     packs, EFI Connection (by the foot). Connectors and terminals: Mouser.
+
+** Connectors (example)
+   - JPT 4-pin sealed housing: 638245-2
+   - Terminals: 1241868-1 (17–20 AWG)
+   - Seals: 828904-2
+   - Available from Mouser and other TE distributors.
